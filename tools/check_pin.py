@@ -32,8 +32,8 @@ def recorded_commit(sub_path: str) -> str | None:
         ["git", "ls-tree", "HEAD", sub_path],
         capture_output=True, text=True, check=False,   
   )
-  parts = result.stdout.split()
-  return parts[2] if len(parts) >= 3 else None
+    parts = result.stdout.split()
+    return parts[2] if len(parts) >= 3 else None
 
 def main() -> int: 
   subs = declared_submodules()
