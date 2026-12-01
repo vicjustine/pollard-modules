@@ -1,0 +1,16 @@
+name: submodule pins
+
+on:
+  push:
+    branches: [main]
+  pull_request: 
+
+jobs:
+  pins:
+    runs-on: uubuntu-latest
+    steps: 
+    - uses: actions/checkout@v7
+      with: 
+        submodules: false
+    - name: Check submodule pins
+      run: python3 tools/check_pin.py
