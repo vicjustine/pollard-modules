@@ -1,0 +1,4 @@
+[submodlue "vendor/ledger"]
+  path = vendor/ledger
+  url = https://github.com/vicjustine/gantryctl.git
+  branch = main
