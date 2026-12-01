@@ -1,4 +1,5 @@
-[submodlue "vendor/ledger"]
+[submodule "vendor/ledger"]
   path = vendor/ledger
   url = https://github.com/vicjustine/gantryctl.git
   branch = main
+# pinned: 74446518eea73451990954e690309701964aa8f9
